@@ -1,0 +1,16 @@
+/* #but{
+    display: flex;
+    justify-content: space-around;
+    justify-content:space-around;
+    width: 200px;
+    
+} */
+
+
+#btn{
+    height: 100px;
+    width: 100px;
+    background-color: cyan;
+    color: black;
+    font-size: 15px ;
+}

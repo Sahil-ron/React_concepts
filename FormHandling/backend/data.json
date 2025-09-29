@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": "c6bb",
+      "trainer": "laxman",
+      "subject": "java",
+      "gender": "MALE",
+      "branches": "BANGLORE"
+    },
+    {
+      "id": "0328",
+      "trainer": "shankar",
+      "subject": "java",
+      "gender": "MALE",
+      "branches": "BANGLORE"
+    },
+    {
+      "id": "5f13",
+      "trainer": "Sahil",
+      "subject": "react js",
+      "gender": "MALE",
+      "branch": "BANGLORE"
+    },
+    {
+      "id": "6cdb",
+      "trainer": "ron",
+      "subject": "react js",
+      "gender": "",
+      "branch": ""
+    },
+    {
+      "id": "cbd9",
+      "trainer": "Sahil",
+      "subject": "java",
+      "gender": "MALE",
+      "branch": "BANGLORE"
+    }
+  ]
+}
