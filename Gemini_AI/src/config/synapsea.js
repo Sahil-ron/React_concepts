@@ -1,4 +1,4 @@
-// const apiKey=import.meta.env.GEMINI_KEY;
+
 
 
 
@@ -40,7 +40,7 @@
 
 // import { GoogleGenAI } from "@google/genai";
 
-// const ai = new GoogleGenAI({ apiKey: "AIzaSyDYIJcsfSw6TYGc_Ga_twV4gc-A9YaJG1s" });
+// const ai = new GoogleGenAI({ apiKey: "" });
 
 // async function main(prompt) {
 //   const response = await ai.models.generateContent({
